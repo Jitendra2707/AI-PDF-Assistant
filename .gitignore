@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node 
+node_modules/
+
+# Environment
+.env
+
+# VS Code
+.vscode/
+
+# Processed files
+processed/
+
+# Uploaded PDFs
+uploads/
+
+# Python cache
+.pytest_cache/
+
+# macOS
+.DS_Store
